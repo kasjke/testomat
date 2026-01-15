@@ -1,0 +1,12 @@
+# Testomat.io API Key Configuration
+# 
+# Copy this file to testomat.properties and add your API key
+# This file is safe to commit to version control
+#
+# testomat.properties is ignored by Git (.gitignore)
+#
+# Example:
+# testomatio.api.key=testomat_your_api_key_here
+
+testomatio.api.key=your_api_key_here
+
